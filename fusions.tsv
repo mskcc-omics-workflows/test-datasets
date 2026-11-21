@@ -1,6 +1,6 @@
 #gene1	gene2	strand1(gene/fusion)	strand2(gene/fusion)	breakpoint1	breakpoint2	site1	site2	type	split_reads1	split_reads2	discordant_mates	coverage1	coverage2	confidence	reading_frame	tags	retained_protein_domains	closest_genomic_breakpoint1	closest_genomic_breakpoint2	gene_id1	gene_id2	transcript_id1	transcript_id2	direction1	direction2	filters	fusion_transcript	peptide_sequence	read_identifiers
-KMT2A	KMT2A	.	.	chr11:118482495	chr11:118468775	.	.	duplication	10	12	5	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.
-EGFR	EGFR	.	.	chr7:55201355	chr7:55173921	.	.	duplication	10	12	5	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.
-FLT3	FLT3	.	.	chr13:28034132	chr13:28034102	.	.	duplication/ITD	10	12	5	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.
-KMT2A	KMT2A	.	.	chr11:118491928	chr11:118468775	.	.	duplication	10	12	5	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.
-BCR	ABL1	.	.	chr22:23290413	chr9:130714455	.	.	translocation	10	12	5	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.
+KMT2A	KMT2A	.	.	chr11:118482495	chr11:118468775	.	.	duplication	10	12	5	.	.	.	.	.	.	.	.	.	.	.	.	.	.	mismappers(2)	.	.	synread1_1,synread1_2
+EGFR	EGFR	.	.	chr7:55201355	chr7:55173921	.	.	duplication	10	12	5	.	.	.	.	.	.	.	.	.	.	.	.	.	.	duplicates(3),mismappers(1)	.	.	synread2_1,synread2_2
+FLT3	FLT3	.	.	chr13:28034132	chr13:28034102	.	.	duplication/ITD	10	12	5	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	synread3_1,synread3_2
+KMT2A	KMT2A	.	.	chr11:118491928	chr11:118468775	.	.	duplication	10	12	5	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	synread4_1,synread4_2
+BCR	ABL1	.	.	chr22:23290413	chr9:130714455	.	.	translocation	10	12	5	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	.	synread5_1,synread5_2

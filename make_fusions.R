@@ -70,6 +70,7 @@ to_arriba <- function(rows, confidence) {
   out[, split_reads2 := "12"]
   out[, discordant_mates := "5"]
   out[, confidence := confidence]
+  out[, read_identifiers := sprintf("synread%d_1,synread%d_2", seq_len(.N), seq_len(.N))]
   out
 }
 
@@ -85,7 +86,10 @@ discarded <- list(
   fixed_row("TP53", "TP53", "chr17:7675000", "chr17:7673000", "duplication")  # non-target, dropped by awk
 )
 
-fwrite(to_arriba(fusions, "high"), file.path(outdir, "fusions.tsv"),
-       sep = "\t", quote = FALSE)
+fus_tab <- to_arriba(fusions, "high")
+# filters: KMT2A-PTD without a duplicates() count, EGFR-KDD with one
+fus_tab[1, filters := "mismappers(2)"]
+fus_tab[2, filters := "duplicates(3),mismappers(1)"]
+fwrite(fus_tab, file.path(outdir, "fusions.tsv"), sep = "\t", quote = FALSE)
 fwrite(to_arriba(discarded, "low"), file.path(outdir, "fusions.discarded.tsv"),
        sep = "\t", quote = FALSE)
